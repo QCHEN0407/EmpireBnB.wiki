@@ -41,7 +41,7 @@
 | `updated_at`     | datetime        | not null                       |
 
 
-- `host_id` references `user(id)`
+- `host_id` references `users(id)`
 - A `listing` **belongsTo** a `user`
 - A `listing` **hasMany** `reviews`
 - A `listing` **hasMany** `bookings`
@@ -57,7 +57,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-- `listing_id` references `listing(id)`
+- `listing_id` references `listings(id)`
 - A `image` **belongsTo** a `listing`
 
 ### `bookings`
@@ -74,7 +74,7 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
-- `listing_id` references `listing(id)`
+- `listing_id` references `listings(id)`
 - `user_id` references `users(id)`
 
 - A `booking` **belongsTo** a `user`
@@ -91,7 +91,7 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
-- `listing_id` references `listing(id)`
+- `listing_id` references `listings(id)`
 - `user_id` references `users(id)`
 
 - A `review` **belongsTo** a `user`
@@ -107,5 +107,5 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
-- `listing_id` references `listing(id)`
-- `user_id` references `user(id)`
+- `listing_id` references `listings(id)`
+- `user_id` references `users(id)`
