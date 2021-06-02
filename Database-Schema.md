@@ -67,7 +67,6 @@
 | `id`           | integer   | not null, primary key          |
 | `user_id`      | integer   | not null, foreign key          |
 | `listing_id`   | integer   | not null, foreign key          |
-| `is_starred`   | boolean   | not null, default to false     |
 | `check_in`     | date      | not null                       |
 | `check_out`    | date      | not null                       |
 | `num_guests`   | integer   | not null                       |
@@ -98,3 +97,15 @@
 - A `review` **belongsTo** a `user`
 - A `review` **belongsTo** a `listing`
 
+### `saves`
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `user_id`      | integer   | not null, foreign key          |
+| `listing_id`   | integer   | not null, foreign key          |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+
+- `listing_id` references `listing(id)`
+- `user_id` references `user(id)`
